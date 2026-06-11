@@ -1,0 +1,4 @@
+<?php
+function affilink_helper_function() {
+    return 'helper loaded';
+}
